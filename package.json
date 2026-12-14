@@ -7,7 +7,11 @@
     "node": ">=20"
   },
   "scripts": {
+<<<<<<< HEAD
     "build": "npm ci --prefix ./Backend && npm ci --prefix ./Frontend && npm run build --prefix ./Frontend && npm run build --prefix ./Backend",
+=======
+    "build": "npm ci --include=dev --prefix ./Backend && npm ci --include=dev --prefix ./Frontend && npm run build --prefix ./Frontend && npm run build --prefix ./Backend",
+>>>>>>> 44e7d20 (monor changes)
     "start": "npm run start --prefix ./Backend"
   },
   "repository": {

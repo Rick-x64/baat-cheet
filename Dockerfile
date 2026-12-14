@@ -8,7 +8,7 @@ COPY Frontend/package.json Frontend/package-lock.json Frontend/
 COPY Backend ./Backend
 COPY Frontend ./Frontend
 
-RUN npm ci --prefix ./Backend && npm ci --prefix ./Frontend
+RUN npm install --prefix ./Backend && npm install --prefix ./Frontend
 RUN npm run build --prefix ./Frontend && npm run build --prefix ./Backend
 
 FROM node:20-alpine AS runner
