@@ -12,7 +12,8 @@ import cors from "cors";
 import { app, server } from "./lib/socket.js";
 // const app = express();
 
-const FRONTEND_DIST = path.join(process.cwd(), "..", "Frontend", "dist");
+const BACKEND_DIR = path.dirname(fileURLToPath(import.meta.url));
+const FRONTEND_DIST = path.resolve(BACKEND_DIR, "../../Frontend/dist");
 
 console.log("Current working directory:", process.cwd());
 console.log("Frontend dist:", FRONTEND_DIST);
